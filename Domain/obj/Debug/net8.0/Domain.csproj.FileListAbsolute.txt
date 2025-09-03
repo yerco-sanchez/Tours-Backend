@@ -1,0 +1,84 @@
+C:\Users\Yerco\Downloads\proto\Tours\Domain\obj\Debug\net8.0\Domain.csproj.AssemblyReference.cache
+C:\Users\Yerco\Downloads\proto\Tours\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Yerco\Downloads\proto\Tours\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+C:\Users\Yerco\Downloads\proto\Tours\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+C:\Users\Yerco\Downloads\proto\Tours\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\Yerco\Downloads\proto\Tours\Domain\bin\Debug\net8.0\Domain.deps.json
+C:\Users\Yerco\Downloads\proto\Tours\Domain\bin\Debug\net8.0\Domain.dll
+C:\Users\Yerco\Downloads\proto\Tours\Domain\bin\Debug\net8.0\Domain.pdb
+C:\Users\Yerco\Downloads\proto\Tours\Domain\obj\Debug\net8.0\Domain.dll
+C:\Users\Yerco\Downloads\proto\Tours\Domain\obj\Debug\net8.0\refint\Domain.dll
+C:\Users\Yerco\Downloads\proto\Tours\Domain\obj\Debug\net8.0\Domain.pdb
+C:\Users\Yerco\Downloads\proto\Tours\Domain\obj\Debug\net8.0\ref\Domain.dll
+C:\Users\Amd-A10\Desktop\Tours\Domain\bin\Debug\net8.0\Domain.deps.json
+C:\Users\Amd-A10\Desktop\Tours\Domain\bin\Debug\net8.0\Domain.dll
+C:\Users\Amd-A10\Desktop\Tours\Domain\bin\Debug\net8.0\Domain.pdb
+C:\Users\Amd-A10\Desktop\Tours\Domain\obj\Debug\net8.0\Domain.csproj.AssemblyReference.cache
+C:\Users\Amd-A10\Desktop\Tours\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amd-A10\Desktop\Tours\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+C:\Users\Amd-A10\Desktop\Tours\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+C:\Users\Amd-A10\Desktop\Tours\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\Amd-A10\Desktop\Tours\Domain\obj\Debug\net8.0\Domain.dll
+C:\Users\Amd-A10\Desktop\Tours\Domain\obj\Debug\net8.0\refint\Domain.dll
+C:\Users\Amd-A10\Desktop\Tours\Domain\obj\Debug\net8.0\Domain.pdb
+C:\Users\Amd-A10\Desktop\Tours\Domain\obj\Debug\net8.0\ref\Domain.dll
+C:\Users\Yerco\Downloads\ToursASD\Tours\Domain\obj\Debug\net8.0\Domain.csproj.AssemblyReference.cache
+C:\Users\Yerco\Downloads\ToursASD\Tours\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Yerco\Downloads\ToursASD\Tours\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+C:\Users\Yerco\Downloads\ToursASD\Tours\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+C:\Users\Yerco\Downloads\ToursASD\Tours\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\Yerco\Downloads\ToursASD\Tours\Domain\bin\Debug\net8.0\Domain.deps.json
+C:\Users\Yerco\Downloads\ToursASD\Tours\Domain\bin\Debug\net8.0\Domain.dll
+C:\Users\Yerco\Downloads\ToursASD\Tours\Domain\bin\Debug\net8.0\Domain.pdb
+C:\Users\Yerco\Downloads\ToursASD\Tours\Domain\obj\Debug\net8.0\Domain.dll
+C:\Users\Yerco\Downloads\ToursASD\Tours\Domain\obj\Debug\net8.0\refint\Domain.dll
+C:\Users\Yerco\Downloads\ToursASD\Tours\Domain\obj\Debug\net8.0\Domain.pdb
+C:\Users\Yerco\Downloads\ToursASD\Tours\Domain\obj\Debug\net8.0\ref\Domain.dll
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Domain\bin\Debug\net8.0\Domain.deps.json
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Domain\bin\Debug\net8.0\Domain.dll
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Domain\bin\Debug\net8.0\Domain.pdb
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Domain\obj\Debug\net8.0\Domain.csproj.AssemblyReference.cache
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Domain\obj\Debug\net8.0\Domain.dll
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Domain\obj\Debug\net8.0\refint\Domain.dll
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Domain\obj\Debug\net8.0\Domain.pdb
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Domain\obj\Debug\net8.0\ref\Domain.dll
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Domain\bin\Debug\net8.0\Domain.deps.json
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Domain\bin\Debug\net8.0\Domain.dll
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Domain\bin\Debug\net8.0\Domain.pdb
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Domain\obj\Debug\net8.0\Domain.csproj.AssemblyReference.cache
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Domain\obj\Debug\net8.0\Domain.dll
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Domain\obj\Debug\net8.0\refint\Domain.dll
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Domain\obj\Debug\net8.0\Domain.pdb
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Domain\obj\Debug\net8.0\ref\Domain.dll
+C:\Users\VICTUS\Desktop\lunes final\Tours\Domain\bin\Debug\net8.0\Domain.deps.json
+C:\Users\VICTUS\Desktop\lunes final\Tours\Domain\bin\Debug\net8.0\Domain.dll
+C:\Users\VICTUS\Desktop\lunes final\Tours\Domain\bin\Debug\net8.0\Domain.pdb
+C:\Users\VICTUS\Desktop\lunes final\Tours\Domain\obj\Debug\net8.0\Domain.csproj.AssemblyReference.cache
+C:\Users\VICTUS\Desktop\lunes final\Tours\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VICTUS\Desktop\lunes final\Tours\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+C:\Users\VICTUS\Desktop\lunes final\Tours\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+C:\Users\VICTUS\Desktop\lunes final\Tours\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\VICTUS\Desktop\lunes final\Tours\Domain\obj\Debug\net8.0\Domain.dll
+C:\Users\VICTUS\Desktop\lunes final\Tours\Domain\obj\Debug\net8.0\refint\Domain.dll
+C:\Users\VICTUS\Desktop\lunes final\Tours\Domain\obj\Debug\net8.0\Domain.pdb
+C:\Users\VICTUS\Desktop\lunes final\Tours\Domain\obj\Debug\net8.0\ref\Domain.dll
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Domain\bin\Debug\net8.0\Domain.deps.json
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Domain\bin\Debug\net8.0\Domain.dll
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Domain\bin\Debug\net8.0\Domain.pdb
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Domain\obj\Debug\net8.0\Domain.csproj.AssemblyReference.cache
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Domain\obj\Debug\net8.0\Domain.dll
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Domain\obj\Debug\net8.0\refint\Domain.dll
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Domain\obj\Debug\net8.0\Domain.pdb
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Domain\obj\Debug\net8.0\ref\Domain.dll

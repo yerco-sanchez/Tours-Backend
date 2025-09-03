@@ -1,0 +1,129 @@
+C:\Users\Yerco\Downloads\proto\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Yerco\Downloads\proto\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Yerco\Downloads\proto\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Yerco\Downloads\proto\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfo.cs
+C:\Users\Yerco\Downloads\proto\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Yerco\Downloads\proto\Tours\Infrastructure\bin\Debug\net8.0\Infrastructure.deps.json
+C:\Users\Yerco\Downloads\proto\Tours\Infrastructure\bin\Debug\net8.0\Infrastructure.runtimeconfig.json
+C:\Users\Yerco\Downloads\proto\Tours\Infrastructure\bin\Debug\net8.0\Infrastructure.dll
+C:\Users\Yerco\Downloads\proto\Tours\Infrastructure\bin\Debug\net8.0\Infrastructure.pdb
+C:\Users\Yerco\Downloads\proto\Tours\Infrastructure\bin\Debug\net8.0\Domain.dll
+C:\Users\Yerco\Downloads\proto\Tours\Infrastructure\bin\Debug\net8.0\Domain.pdb
+C:\Users\Yerco\Downloads\proto\Tours\Infrastructure\obj\Debug\net8.0\Infrastr.15EFFBFE.Up2Date
+C:\Users\Yerco\Downloads\proto\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.dll
+C:\Users\Yerco\Downloads\proto\Tours\Infrastructure\obj\Debug\net8.0\refint\Infrastructure.dll
+C:\Users\Yerco\Downloads\proto\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.pdb
+C:\Users\Yerco\Downloads\proto\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.genruntimeconfig.cache
+C:\Users\Yerco\Downloads\proto\Tours\Infrastructure\obj\Debug\net8.0\ref\Infrastructure.dll
+C:\Users\Amd-A10\Desktop\Tours\Infrastructure\bin\Debug\net8.0\Infrastructure.deps.json
+C:\Users\Amd-A10\Desktop\Tours\Infrastructure\bin\Debug\net8.0\Infrastructure.runtimeconfig.json
+C:\Users\Amd-A10\Desktop\Tours\Infrastructure\bin\Debug\net8.0\Infrastructure.dll
+C:\Users\Amd-A10\Desktop\Tours\Infrastructure\bin\Debug\net8.0\Infrastructure.pdb
+C:\Users\Amd-A10\Desktop\Tours\Infrastructure\bin\Debug\net8.0\Domain.dll
+C:\Users\Amd-A10\Desktop\Tours\Infrastructure\bin\Debug\net8.0\Domain.pdb
+C:\Users\Amd-A10\Desktop\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Amd-A10\Desktop\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Amd-A10\Desktop\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Amd-A10\Desktop\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfo.cs
+C:\Users\Amd-A10\Desktop\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Amd-A10\Desktop\Tours\Infrastructure\obj\Debug\net8.0\Infrastr.15EFFBFE.Up2Date
+C:\Users\Amd-A10\Desktop\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.dll
+C:\Users\Amd-A10\Desktop\Tours\Infrastructure\obj\Debug\net8.0\refint\Infrastructure.dll
+C:\Users\Amd-A10\Desktop\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.pdb
+C:\Users\Amd-A10\Desktop\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.genruntimeconfig.cache
+C:\Users\Amd-A10\Desktop\Tours\Infrastructure\obj\Debug\net8.0\ref\Infrastructure.dll
+C:\Users\Yerco\Downloads\ToursASD\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Yerco\Downloads\ToursASD\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Yerco\Downloads\ToursASD\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Yerco\Downloads\ToursASD\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfo.cs
+C:\Users\Yerco\Downloads\ToursASD\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Yerco\Downloads\ToursASD\Tours\Infrastructure\bin\Debug\net8.0\Infrastructure.deps.json
+C:\Users\Yerco\Downloads\ToursASD\Tours\Infrastructure\bin\Debug\net8.0\Infrastructure.runtimeconfig.json
+C:\Users\Yerco\Downloads\ToursASD\Tours\Infrastructure\bin\Debug\net8.0\Infrastructure.dll
+C:\Users\Yerco\Downloads\ToursASD\Tours\Infrastructure\bin\Debug\net8.0\Infrastructure.pdb
+C:\Users\Yerco\Downloads\ToursASD\Tours\Infrastructure\bin\Debug\net8.0\Domain.dll
+C:\Users\Yerco\Downloads\ToursASD\Tours\Infrastructure\bin\Debug\net8.0\Domain.pdb
+C:\Users\Yerco\Downloads\ToursASD\Tours\Infrastructure\obj\Debug\net8.0\Infrastr.15EFFBFE.Up2Date
+C:\Users\Yerco\Downloads\ToursASD\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.dll
+C:\Users\Yerco\Downloads\ToursASD\Tours\Infrastructure\obj\Debug\net8.0\refint\Infrastructure.dll
+C:\Users\Yerco\Downloads\ToursASD\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.pdb
+C:\Users\Yerco\Downloads\ToursASD\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.genruntimeconfig.cache
+C:\Users\Yerco\Downloads\ToursASD\Tours\Infrastructure\obj\Debug\net8.0\ref\Infrastructure.dll
+C:\Users\Yerco\Downloads\ToursASD\Tours\Infrastructure\bin\Debug\net8.0\Aplication.dll
+C:\Users\Yerco\Downloads\ToursASD\Tours\Infrastructure\bin\Debug\net8.0\Aplication.pdb
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Infrastructure\bin\Debug\net8.0\Infrastructure.deps.json
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Infrastructure\bin\Debug\net8.0\Infrastructure.runtimeconfig.json
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Infrastructure\bin\Debug\net8.0\Infrastructure.dll
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Infrastructure\bin\Debug\net8.0\Infrastructure.pdb
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Infrastructure\bin\Debug\net8.0\Aplication.dll
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Infrastructure\bin\Debug\net8.0\Domain.dll
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Infrastructure\bin\Debug\net8.0\Aplication.pdb
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Infrastructure\bin\Debug\net8.0\Domain.pdb
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.AssemblyReference.cache
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfoInputs.cache
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfo.cs
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Infrastructure\obj\Debug\net8.0\Infrastr.15EFFBFE.Up2Date
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.dll
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Infrastructure\obj\Debug\net8.0\refint\Infrastructure.dll
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.pdb
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.genruntimeconfig.cache
+C:\Users\VICTUS\Desktop\MIercoles\Tours\Infrastructure\obj\Debug\net8.0\ref\Infrastructure.dll
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Infrastructure\bin\Debug\net8.0\Infrastructure.deps.json
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Infrastructure\bin\Debug\net8.0\Infrastructure.runtimeconfig.json
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Infrastructure\bin\Debug\net8.0\Infrastructure.dll
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Infrastructure\bin\Debug\net8.0\Infrastructure.pdb
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Infrastructure\bin\Debug\net8.0\Aplication.dll
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Infrastructure\bin\Debug\net8.0\Domain.dll
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Infrastructure\bin\Debug\net8.0\Aplication.pdb
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Infrastructure\bin\Debug\net8.0\Domain.pdb
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfo.cs
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Infrastructure\obj\Debug\net8.0\Infrastr.15EFFBFE.Up2Date
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.dll
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Infrastructure\obj\Debug\net8.0\refint\Infrastructure.dll
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.pdb
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.genruntimeconfig.cache
+C:\Users\Yerco\Downloads\Toursfinal\Tours\Infrastructure\obj\Debug\net8.0\ref\Infrastructure.dll
+C:\Users\VICTUS\Desktop\lunes final\Tours\Infrastructure\bin\Debug\net8.0\Infrastructure.deps.json
+C:\Users\VICTUS\Desktop\lunes final\Tours\Infrastructure\bin\Debug\net8.0\Infrastructure.runtimeconfig.json
+C:\Users\VICTUS\Desktop\lunes final\Tours\Infrastructure\bin\Debug\net8.0\Infrastructure.dll
+C:\Users\VICTUS\Desktop\lunes final\Tours\Infrastructure\bin\Debug\net8.0\Infrastructure.pdb
+C:\Users\VICTUS\Desktop\lunes final\Tours\Infrastructure\bin\Debug\net8.0\Aplication.dll
+C:\Users\VICTUS\Desktop\lunes final\Tours\Infrastructure\bin\Debug\net8.0\Domain.dll
+C:\Users\VICTUS\Desktop\lunes final\Tours\Infrastructure\bin\Debug\net8.0\Aplication.pdb
+C:\Users\VICTUS\Desktop\lunes final\Tours\Infrastructure\bin\Debug\net8.0\Domain.pdb
+C:\Users\VICTUS\Desktop\lunes final\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.AssemblyReference.cache
+C:\Users\VICTUS\Desktop\lunes final\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VICTUS\Desktop\lunes final\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfoInputs.cache
+C:\Users\VICTUS\Desktop\lunes final\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfo.cs
+C:\Users\VICTUS\Desktop\lunes final\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\VICTUS\Desktop\lunes final\Tours\Infrastructure\obj\Debug\net8.0\Infrastr.15EFFBFE.Up2Date
+C:\Users\VICTUS\Desktop\lunes final\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.dll
+C:\Users\VICTUS\Desktop\lunes final\Tours\Infrastructure\obj\Debug\net8.0\refint\Infrastructure.dll
+C:\Users\VICTUS\Desktop\lunes final\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.pdb
+C:\Users\VICTUS\Desktop\lunes final\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.genruntimeconfig.cache
+C:\Users\VICTUS\Desktop\lunes final\Tours\Infrastructure\obj\Debug\net8.0\ref\Infrastructure.dll
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Infrastructure\bin\Debug\net8.0\Infrastructure.deps.json
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Infrastructure\bin\Debug\net8.0\Infrastructure.runtimeconfig.json
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Infrastructure\bin\Debug\net8.0\Infrastructure.dll
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Infrastructure\bin\Debug\net8.0\Infrastructure.pdb
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Infrastructure\bin\Debug\net8.0\Aplication.dll
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Infrastructure\bin\Debug\net8.0\Domain.dll
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Infrastructure\bin\Debug\net8.0\Aplication.pdb
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Infrastructure\bin\Debug\net8.0\Domain.pdb
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.AssemblyReference.cache
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfoInputs.cache
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfo.cs
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.CoreCompileInputs.cache
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Infrastructure\obj\Debug\net8.0\Infrastr.15EFFBFE.Up2Date
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.dll
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Infrastructure\obj\Debug\net8.0\refint\Infrastructure.dll
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.pdb
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Infrastructure\obj\Debug\net8.0\Infrastructure.genruntimeconfig.cache
+D:\Projects\Proyecto-SI-III\Proyecto final sistemas info\Tours\Infrastructure\obj\Debug\net8.0\ref\Infrastructure.dll
